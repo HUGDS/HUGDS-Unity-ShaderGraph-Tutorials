@@ -28,6 +28,11 @@ Before you access the lab content, make sure to create an empty project as shown
 ![Project Creation Window in Unity Hub](Images/Screenshot-2026-11-22-142238.png)
 
 
+If you want to save your project to github you can use the Unity Hub "Source control Provider" and link your github account as such:
+
+![Project Creation Window in Unity Hub](Images/Screenshot%202026-11-26%20122201.png)
+
+
 ## Note
 
 
